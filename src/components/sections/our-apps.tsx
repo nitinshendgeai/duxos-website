@@ -17,8 +17,15 @@ import { Button } from "@/components/ui/button";
 import { Container } from "@/components/common/container";
 import { SectionHeading } from "@/components/common/section-heading";
 import { Reveal } from "@/components/common/reveal";
+import { siteConfig } from "@/config/site";
+import { cn } from "@/lib/utils";
 import haulLedgerDashboard from "@public/apps/haul-ledger-dashboard.png";
 import societyErpDashboard from "@public/apps/society-erp-dashboard.webp";
+import societyErpBilling from "@public/apps/society-erp-billing.webp";
+import societyErpVisitors from "@public/apps/society-erp-visitors.webp";
+import societyErpComplaints from "@public/apps/society-erp-complaints.webp";
+import societyErpResidents from "@public/apps/society-erp-residents.webp";
+import societyErpAccessControl from "@public/apps/society-erp-access-control.webp";
 
 const haulLedgerCapabilities = [
   {
@@ -74,6 +81,52 @@ const societyErpCapabilities = [
   },
 ];
 
+const societyErpFeatures = [
+  {
+    title: "Bye-law-based billing",
+    description:
+      "Service charges, sinking fund, repair fund, property tax, water, lift, and parking come preloaded from the model bye-laws — fixed per flat, per sq ft, a percentage of construction cost, or an annual budget split equally or by area. Generate a whole month's bills in one click, with PDF invoices and interest tracked automatically on overdue dues.",
+    icon: Receipt,
+    image: societyErpBilling,
+    imageAlt:
+      "Maintenance Billing screen showing collected and outstanding totals and a list of billing cycles",
+  },
+  {
+    title: "Visitor & gate management",
+    description:
+      "Log guests, deliveries, cabs, and service visits at the gate. Residents approve who comes in, security checks them in and out, and a live “inside now” view shows exactly who's on the premises.",
+    icon: DoorOpen,
+    image: societyErpVisitors,
+    imageAlt:
+      "Visitor Log screen listing guests, deliveries, and cabs with check-in and check-out times",
+  },
+  {
+    title: "Complaints & helpdesk",
+    description:
+      "Residents raise complaints by category and priority. The committee assigns each one and tracks it from open to in progress, resolved, and closed, with a running comment trail.",
+    icon: AlertTriangle,
+    image: societyErpComplaints,
+    imageAlt:
+      "Society Complaints screen listing complaints with category, priority, assignee, and status",
+  },
+  {
+    title: "Residents, tenants & flats",
+    description:
+      "A complete register of owners, co-owners, family members, and tenants for every flat — with tenant agreement expiry alerts and a record of every move-in and move-out.",
+    icon: Users,
+    image: societyErpResidents,
+    imageAlt: "Residents screen listing owners, co-owners, family members, and dependents by flat",
+  },
+  {
+    title: "Role-based access control",
+    description:
+      "Fine-grained permissions for admin, committee, manager, security, staff, residents, and tenants. Choose exactly which screens each role sees, with one tick in a single access matrix.",
+    icon: LockKeyhole,
+    image: societyErpAccessControl,
+    imageAlt: "Forms Matrix screen showing which app screens are visible to each role",
+  },
+];
+
 const comingSoonApps = [
   { name: "MandalApp", icon: Users },
   { name: "DuxOS Lite", icon: Smartphone },
@@ -125,7 +178,11 @@ export function OurApps() {
                   size="lg"
                   className="mt-2 h-11 w-fit px-6 text-base"
                   render={
-                    <a href="https://fleet.duxos.in/" target="_blank" rel="noreferrer noopener" />
+                    <a
+                      href={siteConfig.links.haulLedger}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                    />
                   }
                 >
                   Open Haul Ledger
@@ -165,7 +222,7 @@ export function OurApps() {
                     <span className="size-2.5 rounded-full bg-amber-400/70" />
                     <span className="size-2.5 rounded-full bg-emerald-400/70" />
                     <span className="text-muted-foreground ml-3 font-mono text-xs">
-                      erpariana.duxos.in
+                      society.duxos.in
                     </span>
                   </div>
                   <Image
@@ -214,7 +271,7 @@ export function OurApps() {
                   className="mt-2 h-11 w-fit px-6 text-base"
                   render={
                     <a
-                      href="https://erpariana.duxos.in/"
+                      href={siteConfig.links.societyErp}
                       target="_blank"
                       rel="noreferrer noopener"
                     />
@@ -225,6 +282,38 @@ export function OurApps() {
                 </Button>
               </div>
             </div>
+
+            {societyErpFeatures.map((feature, i) => (
+              <div
+                key={feature.title}
+                className="border-border/60 grid grid-cols-1 border-t lg:grid-cols-2"
+              >
+                <div className={cn("p-6 sm:p-10", i % 2 === 1 && "lg:order-2")}>
+                  <div className="ring-foreground/10 overflow-hidden rounded-xl ring-1">
+                    <Image
+                      src={feature.image}
+                      alt={feature.imageAlt}
+                      className="h-auto w-full"
+                      sizes="(min-width: 1024px) 50vw, 100vw"
+                    />
+                  </div>
+                </div>
+                <div
+                  className={cn(
+                    "flex flex-col justify-center gap-3 p-6 sm:p-10",
+                    i % 2 === 1 && "lg:order-1"
+                  )}
+                >
+                  <div className="bg-primary/10 text-primary flex size-9 items-center justify-center rounded-lg">
+                    <feature.icon className="size-4" aria-hidden="true" />
+                  </div>
+                  <h4 className="text-lg font-semibold tracking-tight">{feature.title}</h4>
+                  <p className="text-muted-foreground text-sm leading-relaxed">
+                    {feature.description}
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
         </Reveal>
 

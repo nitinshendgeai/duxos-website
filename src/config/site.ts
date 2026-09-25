@@ -22,7 +22,7 @@ export const siteConfig = {
   ],
   links: {
     haulLedger: "https://fleet.duxos.in/",
-    societyErp: "https://erpariana.duxos.in/",
+    societyErp: "https://society.duxos.in/",
   },
   contactEmail: "admin@duxos.in",
 } as const;
