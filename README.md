@@ -67,8 +67,11 @@ deployed) — regenerate the derived assets with `sharp` if the source mark chan
   legal copy, not AI-drafted text. Add `src/app/privacy/page.tsx` and `src/app/terms/page.tsx`
   (a shared `LegalPage` layout pattern was used previously and can be recreated) once that copy
   exists, and re-add the links in `footerNav` in `src/config/site.ts`.
-- `siteConfig.contactEmail` (`hello@duxos.in`) is used for every "Book a Demo" CTA on the site —
-  confirm this inbox is real and monitored before launch.
+- `siteConfig.contactEmail` (`admin@duxos.in`) is used for the fallback contact link in the CTA
+  section, the footer, and structured data — confirm this inbox is real and monitored before
+  launch.
+- The header, hero, mobile nav, and CTA section link directly to the two live apps
+  (`siteConfig.links.haulLedger`, `siteConfig.links.societyErp`) instead of a "Book a Demo" form.
 - There are no social links on the site by design — they were unverified guesses and were
   removed rather than shipped. Add real ones to `siteConfig.links` and the footer if/when the
   accounts exist.

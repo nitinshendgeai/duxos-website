@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -34,17 +34,26 @@ export function Hero() {
           tools with one platform — built for teams who work on the ground, not just behind a desk.
         </p>
 
-        <div className="mt-10 flex flex-col items-center gap-3 sm:flex-row">
+        <div className="mt-10 flex flex-col flex-wrap items-center justify-center gap-3 sm:flex-row">
           <Button
             size="lg"
             className="h-11 px-6 text-base"
-            render={<a href={siteConfig.links.demo} />}
+            render={
+              <a href={siteConfig.links.haulLedger} target="_blank" rel="noreferrer noopener" />
+            }
           >
-            Book a Demo
-            <ArrowRight
-              aria-hidden="true"
-              className="transition-transform group-hover/button:translate-x-0.5"
-            />
+            Open Haul Ledger
+            <ArrowUpRight aria-hidden="true" />
+          </Button>
+          <Button
+            size="lg"
+            className="h-11 px-6 text-base"
+            render={
+              <a href={siteConfig.links.societyErp} target="_blank" rel="noreferrer noopener" />
+            }
+          >
+            Open Society ERP
+            <ArrowUpRight aria-hidden="true" />
           </Button>
           <Button
             size="lg"

@@ -1,3 +1,5 @@
+import { ArrowUpRight } from "lucide-react";
+
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/common/container";
 import { Logo } from "@/components/common/logo";
@@ -30,9 +32,27 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <Button className="hidden sm:inline-flex" render={<a href={siteConfig.links.demo} />}>
-            Book a Demo
-          </Button>
+          <div className="hidden items-center gap-2 sm:flex">
+            <Button
+              size="sm"
+              variant="outline"
+              render={
+                <a href={siteConfig.links.haulLedger} target="_blank" rel="noreferrer noopener" />
+              }
+            >
+              Haul Ledger
+              <ArrowUpRight aria-hidden="true" />
+            </Button>
+            <Button
+              size="sm"
+              render={
+                <a href={siteConfig.links.societyErp} target="_blank" rel="noreferrer noopener" />
+              }
+            >
+              Society ERP
+              <ArrowUpRight aria-hidden="true" />
+            </Button>
+          </div>
           <MobileNav />
         </div>
       </Container>

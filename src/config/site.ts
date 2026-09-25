@@ -21,9 +21,10 @@ export const siteConfig = {
     "multi branch business platform",
   ],
   links: {
-    demo: "#cta",
+    haulLedger: "https://fleet.duxos.in/",
+    societyErp: "https://erpariana.duxos.in/",
   },
-  contactEmail: "hello@duxos.in",
+  contactEmail: "admin@duxos.in",
 } as const;
 
 export type NavItem = {
@@ -36,6 +37,7 @@ export const mainNav: NavItem[] = [
   { label: "Modules", href: "#modules" },
   { label: "Industries", href: "#industries" },
   { label: "AI Copilot", href: "#ai-copilot" },
+  { label: "Our Apps", href: "#apps" },
 ];
 
 export const footerNav: { title: string; items: NavItem[] }[] = [
@@ -46,6 +48,7 @@ export const footerNav: { title: string; items: NavItem[] }[] = [
       { label: "Core modules", href: "#modules" },
       { label: "Enterprise features", href: "#enterprise" },
       { label: "AI Copilot", href: "#ai-copilot" },
+      { label: "Our Apps", href: "#apps" },
     ],
   },
   {

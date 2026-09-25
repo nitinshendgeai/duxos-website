@@ -7,6 +7,7 @@ import { CoreModules } from "@/components/sections/core-modules";
 import { Industries } from "@/components/sections/industries";
 import { EnterpriseFeatures } from "@/components/sections/enterprise-features";
 import { AiCopilot } from "@/components/sections/ai-copilot";
+import { OurApps } from "@/components/sections/our-apps";
 import { Cta } from "@/components/sections/cta";
 
 export default function Home() {
@@ -21,6 +22,7 @@ export default function Home() {
         <Industries />
         <EnterpriseFeatures />
         <AiCopilot />
+        <OurApps />
         <Cta />
       </main>
       <SiteFooter />

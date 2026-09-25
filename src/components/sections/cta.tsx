@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/common/container";
@@ -30,23 +30,49 @@ export function Cta() {
                 <br className="hidden sm:block" /> Ready when you are.
               </h2>
               <p className="text-muted-foreground max-w-xl text-lg text-balance">
-                Talk to our team about which modules fit how you operate today — and what replacing
-                the spreadsheets, chats, and paper trail could change.
+                Haul Ledger and DUX OS Society ERP are live today — open either one and see DuxOS
+                running on a real operation.
               </p>
               <div className="mt-2 flex flex-col items-center gap-3">
-                <Button
-                  size="lg"
-                  className="h-11 px-6 text-base"
-                  render={<a href={`mailto:${siteConfig.contactEmail}`} />}
-                >
-                  Book a Demo
-                  <ArrowRight
-                    aria-hidden="true"
-                    className="transition-transform group-hover/button:translate-x-0.5"
-                  />
-                </Button>
+                <div className="flex flex-col items-center gap-3 sm:flex-row">
+                  <Button
+                    size="lg"
+                    className="h-11 px-6 text-base"
+                    render={
+                      <a
+                        href={siteConfig.links.haulLedger}
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      />
+                    }
+                  >
+                    Open Haul Ledger
+                    <ArrowUpRight aria-hidden="true" />
+                  </Button>
+                  <Button
+                    size="lg"
+                    className="h-11 px-6 text-base"
+                    render={
+                      <a
+                        href={siteConfig.links.societyErp}
+                        target="_blank"
+                        rel="noreferrer noopener"
+                      />
+                    }
+                  >
+                    Open Society ERP
+                    <ArrowUpRight aria-hidden="true" />
+                  </Button>
+                </div>
                 <p className="text-muted-foreground text-sm">
-                  No commitment — just a walkthrough of your operation on DuxOS.
+                  No meeting to book — just open the app. Prefer to talk first? Email{" "}
+                  <a
+                    href={`mailto:${siteConfig.contactEmail}`}
+                    className="text-foreground underline underline-offset-4"
+                  >
+                    {siteConfig.contactEmail}
+                  </a>
+                  .
                 </p>
               </div>
             </div>

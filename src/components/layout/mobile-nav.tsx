@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { Menu } from "lucide-react";
+import { ArrowUpRight, Menu } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -50,9 +50,30 @@ export function MobileNav() {
         <div className="mt-auto flex flex-col gap-2 p-4">
           <SheetClose
             nativeButton={false}
-            render={<Button render={<a href={siteConfig.links.demo} />} />}
+            render={
+              <Button
+                variant="outline"
+                render={
+                  <a href={siteConfig.links.haulLedger} target="_blank" rel="noreferrer noopener" />
+                }
+              />
+            }
           >
-            Book a Demo
+            Open Haul Ledger
+            <ArrowUpRight aria-hidden="true" />
+          </SheetClose>
+          <SheetClose
+            nativeButton={false}
+            render={
+              <Button
+                render={
+                  <a href={siteConfig.links.societyErp} target="_blank" rel="noreferrer noopener" />
+                }
+              />
+            }
+          >
+            Open Society ERP
+            <ArrowUpRight aria-hidden="true" />
           </SheetClose>
         </div>
       </SheetContent>
