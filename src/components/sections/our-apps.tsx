@@ -1,4 +1,3 @@
-import Image from "next/image";
 import {
   AlertTriangle,
   ArrowUpRight,
@@ -17,6 +16,7 @@ import { Button } from "@/components/ui/button";
 import { Container } from "@/components/common/container";
 import { SectionHeading } from "@/components/common/section-heading";
 import { Reveal } from "@/components/common/reveal";
+import { ZoomableImage } from "@/components/common/zoomable-image";
 import { siteConfig } from "@/config/site";
 import { cn } from "@/lib/utils";
 import haulLedgerDashboard from "@public/apps/haul-ledger-dashboard.png";
@@ -200,10 +200,10 @@ export function OurApps() {
                       fleet.duxos.in
                     </span>
                   </div>
-                  <Image
+                  <ZoomableImage
                     src={haulLedgerDashboard}
                     alt="Haul Ledger dashboard showing active vehicles, profit and loss, revenue trend, trip pipeline, and recent bills"
-                    className="h-auto w-full"
+                    title="Haul Ledger dashboard"
                     sizes="(min-width: 1024px) 50vw, 100vw"
                   />
                 </div>
@@ -225,10 +225,10 @@ export function OurApps() {
                       society.duxos.in
                     </span>
                   </div>
-                  <Image
+                  <ZoomableImage
                     src={societyErpDashboard}
                     alt="DUX OS Society ERP dashboard showing total and occupied flats, residents, active staff, visitors today, open complaints, and maintenance dues"
-                    className="h-auto w-full"
+                    title="DUX OS Society ERP dashboard"
                     sizes="(min-width: 1024px) 50vw, 100vw"
                   />
                 </div>
@@ -290,10 +290,10 @@ export function OurApps() {
               >
                 <div className={cn("p-6 sm:p-10", i % 2 === 1 && "lg:order-2")}>
                   <div className="ring-foreground/10 overflow-hidden rounded-xl ring-1">
-                    <Image
+                    <ZoomableImage
                       src={feature.image}
                       alt={feature.imageAlt}
-                      className="h-auto w-full"
+                      title={feature.title}
                       sizes="(min-width: 1024px) 50vw, 100vw"
                     />
                   </div>
