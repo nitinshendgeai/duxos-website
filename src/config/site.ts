@@ -19,6 +19,9 @@ export const siteConfig = {
     "HRMS and payroll",
     "enterprise workflow automation",
     "multi branch business platform",
+    "housing society management software",
+    "society ERP",
+    "maintenance billing software",
   ],
   links: {
     haulLedger: "https://fleet.duxos.in/",
@@ -33,28 +36,30 @@ export type NavItem = {
 };
 
 export const mainNav: NavItem[] = [
-  { label: "Why DuxOS", href: "#why-duxos" },
-  { label: "Modules", href: "#modules" },
-  { label: "Industries", href: "#industries" },
-  { label: "AI Copilot", href: "#ai-copilot" },
-  { label: "Our Apps", href: "#apps" },
+  { label: "Why DuxOS", href: "/#why-duxos" },
+  { label: "Modules", href: "/#modules" },
+  { label: "Industries", href: "/#industries" },
+  { label: "AI Copilot", href: "/#ai-copilot" },
+  { label: "Society ERP", href: "/society" },
+  { label: "Our Apps", href: "/#apps" },
 ];
 
 export const footerNav: { title: string; items: NavItem[] }[] = [
   {
     title: "Platform",
     items: [
-      { label: "Why DuxOS", href: "#why-duxos" },
-      { label: "Core modules", href: "#modules" },
-      { label: "Enterprise features", href: "#enterprise" },
-      { label: "AI Copilot", href: "#ai-copilot" },
-      { label: "Our Apps", href: "#apps" },
+      { label: "Why DuxOS", href: "/#why-duxos" },
+      { label: "Core modules", href: "/#modules" },
+      { label: "Enterprise features", href: "/#enterprise" },
+      { label: "AI Copilot", href: "/#ai-copilot" },
+      { label: "DuxOS Society", href: "/society" },
+      { label: "Our Apps", href: "/#apps" },
     ],
   },
   {
     title: "Company",
     items: [
-      { label: "Contact sales", href: "#cta" },
+      { label: "Contact sales", href: "/#cta" },
       { label: siteConfig.contactEmail, href: `mailto:${siteConfig.contactEmail}` },
     ],
   },
