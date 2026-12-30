@@ -227,7 +227,7 @@ export default function SocietyPage() {
               <p className="text-primary-foreground/70 text-sm font-semibold tracking-widest uppercase">Get started</p>
               <h2 className="text-3xl font-semibold tracking-tight">See how DuxOS can work for your society.</h2>
               <p className="text-primary-foreground/80 leading-relaxed">
-                Explore the live platform or contact our team to discuss your society's requirements.
+                Explore the live platform or contact our team to discuss your society&apos;s requirements.
               </p>
             </div>
             <div className="flex shrink-0 flex-wrap gap-3">
