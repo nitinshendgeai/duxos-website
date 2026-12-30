@@ -1,20 +1,10 @@
 import type { Metadata } from "next";
 import {
-  Activity,
   Bot,
   Building2,
   Calculator,
-  ChartNoAxesCombined,
   Check,
-  ClipboardList,
-  CreditCard,
-  FileText,
-  Headset,
-  Landmark,
-  Mail,
   Smartphone,
-  Users,
-  Workflow,
   Wrench,
 } from "lucide-react";
 
